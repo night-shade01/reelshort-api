@@ -4,6 +4,7 @@ import requests
 import re
 import json
 import logging
+import os
 
 # Setup logging
 logging.basicConfig(level=logging.DEBUG, format='%(asctime)s - %(name)s - %(levelname)s - %(message)s')
